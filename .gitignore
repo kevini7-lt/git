@@ -1,0 +1,48 @@
+# OS junk
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Editor folders
+.vscode/
+.idea/
+
+# Logs
+*.log
+*.log.*
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Common build outputs
+dist/
+build/
+out/
+release/
+debug/
+target/
+
+# JavaScript / TypeScript
+node_modules/
+coverage/
+.parcel-cache/
+.next/
+.nuxt/
+.svelte-kit/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Temporary files
+*.tmp
+*.temp
